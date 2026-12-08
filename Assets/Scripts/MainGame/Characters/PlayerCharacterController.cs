@@ -61,7 +61,8 @@ public class PlayerCharacterController : MonoBehaviour
     public void ToggleMoving(bool shouldMove)
     {
         isMoving = shouldMove;
-        if (navMeshAgent) navMeshAgent.enabled = shouldMove;
+        //   if (navMeshAgent) navMeshAgent.enabled = shouldMove;
+        if (navMeshAgent) navMeshAgent.isStopped = !shouldMove;
     }
 
     public void SetDestination(Transform targetTransformWaypoint)
@@ -79,7 +80,7 @@ public class PlayerCharacterController : MonoBehaviour
     {
         hp -= damageAmount;
         float hpPercentLeft = (float) hp / startingHp;
-        animator.SetLayerWeight(1, (1 - hpPercentLeft));
+        animator.SetLayerWeight(HurtLayerIndex, (1 - hpPercentLeft));
         onTakeDamageEvent.Invoke(hp);
         onTakeDamageEventAction.Invoke(hp);
     }
@@ -93,6 +94,7 @@ public class PlayerCharacterController : MonoBehaviour
         ToggleMoving(true);
         SetDestination(pathWaypoints[0]);
         InitializeInputActions();
+        animator.SetLayerWeight(HurtLayerIndex, 0);
         // if (waypoint)
         // {
         //     SetDestination(waypoint);
