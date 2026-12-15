@@ -5406,11 +5406,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 247057fdf6fa1a5418c7f3153e703e01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  fireHazardData: {fileID: 11400000, guid: f78eea9e8070f4d4695a67a90387fc7c, type: 2}
   onCharacterEntered:
     m_PersistentCalls:
       m_Calls: []
-  minFireDamage: 5
-  maxFireDamage: 10
 --- !u!82 &2477434971597152021
 AudioSource:
   m_ObjectHideFlags: 0

@@ -9,14 +9,14 @@ using Random = UnityEngine.Random;
 public class FireHazard : MonoBehaviour
 {
     public event UnityAction<FireEnteredEventArgs> onCharacterEnteredAction;
-    
-    //[HideInInspector] public FireHazardScriptableObject fireHazardData;
+
+    [SerializeField] private FireHazardData fireHazardData;
 
     [SerializeField]
     private UnityEvent<FireEnteredEventArgs> onCharacterEntered = new UnityEvent<FireEnteredEventArgs>();
     
-    [SerializeField] int minFireDamage;
-    [SerializeField] int maxFireDamage;
+    // [SerializeField] int minFireDamage;
+    // [SerializeField] int maxFireDamage;
 
     // public void SetScriptableData(FireHazardScriptableObject fireHazardScriptableObject)
     // {
@@ -39,13 +39,15 @@ public class FireHazard : MonoBehaviour
                 targetCharacterController = other.GetComponent<PlayerCharacterController>()
             };
             onCharacterEntered?.Invoke(fireEnteredEventArgs);
-            onCharacterEnteredAction.Invoke(fireEnteredEventArgs);
+            onCharacterEnteredAction?.Invoke(fireEnteredEventArgs);
         }
     }
 
     int CalculateFireDamage()
     {
-        return Random.Range(minFireDamage, maxFireDamage);
+        int damage = Random.Range(fireHazardData.MinimumDamage, fireHazardData.MaximumDamage);
+        Debug.Log("Damage is " + damage);
+        return damage;
     }
 }
 

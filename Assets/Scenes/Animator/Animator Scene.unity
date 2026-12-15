@@ -4944,10 +4944,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
-      propertyPath: fireHazardData
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
       propertyPath: onPlayerEntered.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
@@ -14801,24 +14797,17 @@ PrefabInstance:
       objectReference: {fileID: 1052503020}
     - target: {fileID: 1826203221872692980, guid: fc9487c1767e0d844acca4bf4851dad9, type: 3}
       propertyPath: m_Name
-      value: Marco Character
+      value: Shmuela Character
+      objectReference: {fileID: 0}
+    - target: {fileID: 6548616206445521863, guid: fc9487c1767e0d844acca4bf4851dad9, type: 3}
+      propertyPath: m_Speed
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fc9487c1767e0d844acca4bf4851dad9, type: 3}
---- !u!114 &1498386794 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1771764575031391510, guid: fc9487c1767e0d844acca4bf4851dad9, type: 3}
-  m_PrefabInstance: {fileID: 1498386793}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4526f27c09e5b834aacf72692d8f6383, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &1518868697
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16685,10 +16674,6 @@ PrefabInstance:
     - target: {fileID: 236807448786695102, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
-      propertyPath: fireHazardData
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
       propertyPath: onPlayerEntered.m_PersistentCalls.m_Calls.Array.size
@@ -19432,7 +19417,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hpText: {fileID: 141644880}
-  bobby: {fileID: 1498386794}
+  bobby: {fileID: 1771764574103692415}
 --- !u!114 &2136455733
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19445,9 +19430,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06fb44a2a2621014dbe31688fc768920, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerCharacterController: {fileID: 1498386794}
-  fireHazardScriptableObjects:
-  - {fileID: 11400000, guid: 64cf5012ead0b7642a86b2e05a38938e, type: 2}
+  playerCharacterController: {fileID: 1771764574103692415}
   fireHazards:
   - {fileID: 878030380}
   - {fileID: 1912252888}
@@ -19523,10 +19506,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
-      propertyPath: fireHazardData
-      value: 
-      objectReference: {fileID: 11400000, guid: 29e5d4c1487e0d146bce5af696d2d734, type: 2}
-    - target: {fileID: 794181239830873258, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
       propertyPath: onPlayerEntered.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
@@ -19559,6 +19538,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 917d8b68eb2c4c941a7303611e8c74c4, type: 3}
+--- !u!114 &1771764574103692415 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1771764575031391510, guid: fc9487c1767e0d844acca4bf4851dad9, type: 3}
+  m_PrefabInstance: {fileID: 1498386793}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4526f27c09e5b834aacf72692d8f6383, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &5880559209721436138
 PrefabInstance:
   m_ObjectHideFlags: 0
