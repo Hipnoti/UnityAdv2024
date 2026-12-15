@@ -33,7 +33,7 @@ public class SaveGameManager : MonoBehaviour
         serializedSaveGame.currentWaypointIndex = gameManager.playerCharacterController.CurrentWaypointIndex;
         
          //   SaveToJson();
-         SaveToBinary();
+     //   SaveToBinary();
     }
 
     [ContextMenu("Load!")]
@@ -41,7 +41,7 @@ public class SaveGameManager : MonoBehaviour
     {
     //    LoadFromJson();
 
-         LoadFromBinary();
+       //  LoadFromBinary();
         
          // gameManager.playerCharacterController.transform.position = serializedSaveGame.playerPosition;
          // gameManager.playerCharacterController.transform.eulerAngles = serializedSaveGame.playerRotation;
