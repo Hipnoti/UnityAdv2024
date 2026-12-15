@@ -11,16 +11,16 @@ public class GameManager : MonoBehaviour
     [SerializeField] private FireHazardScriptableObject[] fireHazardScriptableObjects;
     [SerializeField] private FireHazard[] fireHazards;
 
-    private void Start()
-    {
-        foreach (FireHazard fireHazard in fireHazards)
-        {
-            fireHazard.fireHazardData = 
-                fireHazardScriptableObjects[Random.Range(0, fireHazardScriptableObjects.Length)];
-            fireHazard.onCharacterEnteredAction += HandleCharacterEnteredFire;
-        }
-      
-    }
+    // private void Start()
+    // {
+    //     foreach (FireHazard fireHazard in fireHazards)
+    //     {
+    //         fireHazard.fireHazardData = 
+    //             fireHazardScriptableObjects[Random.Range(0, fireHazardScriptableObjects.Length)];
+    //         fireHazard.onCharacterEnteredAction += HandleCharacterEnteredFire;
+    //     }
+    //   
+    // }
 
     public void HandleCharacterEnteredFire(FireEnteredEventArgs args)
     {
